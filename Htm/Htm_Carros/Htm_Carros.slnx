@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Htm_Carros.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>

@@ -1,0 +1,156 @@
+    /* Base/Geral */
+    body {
+      font-family: Arial, sans-serif;
+      padding: 25px;
+    }
+
+    h1,
+    h2 {
+      margin-top: 20px;
+    }
+
+    hr {
+      border-color: rgb(11, 87, 219);
+    }
+
+    select,
+    input,
+    button {
+      margin: 5px;
+      padding: 5px;
+    }
+
+    /* Header */
+    #titulo {
+      color: white;
+      text-align: center;
+      background: rgb(11, 87, 219);
+      width: 100%;
+      height: 100px;
+      margin: 0px;
+    }
+
+    #topo {
+      width: 100%;
+      position: sticky;
+      top: 0;
+      padding: 30px 0;
+      z-index: 200;
+      border-bottom: 2px solid rgb(11, 87, 219);
+      background: white;
+    }
+
+    /* Tabela */
+    table {
+      border-collapse: collapse;
+      width: 90%;
+      margin-top: 20px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    th,
+    td {
+      border: 1px solid #ccc;
+      padding: 5px;
+      text-align: center;
+    }
+
+    th {
+      background-color: lightgray;
+      color: rgb(2, 2, 2);
+    }
+
+    /*Botões*/
+    .btn {
+      border: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      color: white;
+      cursor: pointer;
+      font-size: 13px;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .btn:hover {
+      transform: scale(1.03);
+    }
+
+    .btn-azul {
+      background-color: #0b57db;
+    }
+
+    .btn-azul:hover {
+      background-color: #0846b0;
+    }
+
+    .btn-update {
+      background-color: orange;
+    }
+
+    .btn-update:hover {
+      background-color: darkorange;
+    }
+
+    .btn-remover {
+      background-color: #d31616;
+    }
+
+    .btn-remover:hover {
+      background-color: #a50f0f;
+    }
+
+    .btn-normal {
+      background-color: #a9a9a9;
+    }
+
+    .btn-normal:hover {
+      background-color: #909090;
+    }
+
+    .btn-reset {
+      background-color: white;
+      color: #0b57db;
+      border: 1px solid #0b57db;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-reset:hover {
+      background-color: #b7d2ff;
+      color: #0b57db;
+    }
+
+
+    /* Dinâmicos (Status e Animações) */
+    .vendido {
+      color: red;
+      font-weight: bold;
+    }
+
+    .ok {
+      color: green;
+    }
+
+    .aviso {
+      color: orange;
+      font-weight: bold;
+    }
+
+    .form-edicao {
+      border: 2px solid orange;
+      animation: piscarBorda 2s infinite;
+    }
+
+    @keyframes piscarBorda {
+      0% {
+        border-color: orange;
+      }
+
+      50% {
+        border-color: transparent;
+      }
+
+      100% {
+        border-color: orange;
+      }
+    }

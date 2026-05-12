@@ -1,0 +1,86 @@
+﻿<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>StandAuto: Gestão de Veículos</title>
+
+    <!-- Estilo e Ícones -->
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://kit.fontawesome.com/61a60f3655.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body onload="load()">
+
+    <div id="topo">
+
+        <!-- Header -->
+        <div id="titulo">
+            <br>
+            <h1>StandAuto: Gestão de Veículos</h1>
+        </div>
+
+        <!-- Formulário -->
+
+        <h2>Adicionar / Editar Veículo</h2>
+        <form id="formVeiculo">
+            <input type="hidden" id="editIndex" />
+            <input type="text" id="marca" placeholder="Marca" required />
+            <input type="text" id="modelo" placeholder="Modelo" required />
+            <input type="number" id="ano" placeholder="Ano" required />
+            <label>Data da Última Inspeção<input type="date" id="inspecao" required /></label>
+            <label><br><input type="checkbox" id="vendido" />Vendido</label>
+            <button type="submit" id="guardarForm" class="btn btn-azul">
+                <i class="fa-solid fa-plus"></i> Adicionar
+                Veículo
+            </button>
+            <button type="button" id="cancelarEdicao" class="btn btn-reset" onclick="resetForm()">
+    <i class="fa-solid fa-xmark"></i> Cancelar / Limpar
+</button>
+        </form>
+        <hr>
+
+
+        <!-- Filtros -->
+        <h2>Filtros</h2>
+        <select id="filtroMarca">
+            <option value="">Todas as marcas</option>
+        </select>
+        <select id="filtroAno">
+            <option value="">Todos os anos</option>
+        </select>
+        <select id="filtroVendido">
+            <option value="">Todos</option>
+            <option value="false">Disponíveis</option>
+            <option value="true">Vendidos</option>
+        </select>
+        <button id="resetFiltros" class="btn btn-reset"><i class="fa fa-trash"></i> Limpar filtros</button>
+    </div>
+
+    <!-- Tabela -->
+    <div id="tabela">
+        <table>
+            <thead>
+                <tr>
+                    <th>Marca</th>
+                    <th>Modelo</th>
+                    <th>Ano</th>
+                    <th>Última Inspeção</th>
+                    <th>Disponibilidade para Venda</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="tabelaVeiculos"></tbody>
+        </table>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js\db.js"></script>
+    <script src="js\ui.js"></script>
+    <script src="js\app.js"></script>
+
+
+</body>
+
+</html>

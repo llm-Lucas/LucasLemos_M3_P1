@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.1.7" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Lib_CarrosDB">
+      <HintPath>..\..\ClassLib\Lib_CarrosDB\bin\Debug\net10.0\Lib_CarrosDB.dll</HintPath>
+    </Reference>
+    <Reference Include="Lib_DAL">
+      <HintPath>..\..\ClassLib\Lib_DAL\bin\Debug\net10.0\Lib_DAL.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
