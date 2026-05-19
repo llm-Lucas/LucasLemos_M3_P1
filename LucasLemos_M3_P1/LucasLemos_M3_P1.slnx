@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/AutoAvaliacao/">
+    <File Path="../../../../../../Downloads/AutoAvaliacao/AutoAvaliacao/AutoAvaliacao_LucasLemos_M3P1.xlsx" />
+  </Folder>
   <Project Path="../Api/M3_WebApi_P1/M3_WebApi_P1.csproj" />
   <Project Path="../ClassLib/Lib_CarrosDB/Lib_CarrosDB.csproj" />
   <Project Path="../ClassLib/Lib_DAL/Lib_DAL.csproj" />
